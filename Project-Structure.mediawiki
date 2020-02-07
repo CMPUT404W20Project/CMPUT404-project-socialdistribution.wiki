@@ -1,26 +1,21 @@
 This is the main project structure (not including all the files, you can check the codebase). <br> 
-The advantage of modularization is more manageable and easy to collaborate as a team. 
+The advantage of modularization is more manageable and easy to collaborate as a team. <br>
+Create multiple small apps in one django project. app ~= module.
 ```bash
 socialdistribution/        <-- project root
-├───accounts/               <-- django module  (one account will have an author, posts, comments, relationships)
+├───accounts/               <-- django app  (one account will have an author, posts, comments, relationships)
 │   ├───tests/
 │   ├───__init__.py
 │   ├───urls.py
 │   └───views.py
 │
-├───authors/               <-- django module( authors or the users)
+├───authors/               <-- django app( authors or the users)
 │   ├───tests/
 │   ├───__init__.py
 │   ├───urls.py
 │   └───views.py
 │
-├───admin/                 <-- django module
-│   ├───tests/
-│   ├───__init__.py
-│   ├───urls.py
-│   └───views.py
-│
-├───posts/                 <-- django module
+├───posts/                 <-- django module/app
 │   ├───tests/
 │   ├───models/
 │   ├───__init__.py
