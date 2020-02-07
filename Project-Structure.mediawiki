@@ -1,0 +1,85 @@
+This is the main project structure (not including all the files, you can check the codebase). <br> 
+The advantage of modularization is more manageable and easy to collaborate as a team. 
+```bash
+socialdistribution/        <-- project root
+├───accounts/               <-- django module  (one account will have an author, posts, comments, relationships)
+│   ├───tests/
+│   ├───__init__.py
+│   ├───urls.py
+│   └───views.py
+│
+├───authors/               <-- django module( authors or the users)
+│   ├───tests/
+│   ├───__init__.py
+│   ├───urls.py
+│   └───views.py
+│
+├───admin/                 <-- django module
+│   ├───tests/
+│   ├───__init__.py
+│   ├───urls.py
+│   └───views.py
+│
+├───posts/                 <-- django module
+│   ├───tests/
+│   ├───models/
+│   ├───__init__.py
+│   ├───markdown.py
+│   ├───urls.py
+│   └───views.py
+│
+├───comments/                
+│   ├───tests/
+│   ├───models/
+│   ├───__init__.py
+│   ├───markdown.py
+│   ├───urls.py
+│   └───views.py
+│
+├───relationship/                 
+│   ├───tests/
+│   ├───models/
+│   ├───__init__.py
+│   ├───urls.py
+│   └───views.py
+│
+├───static/                 
+│   ├───css/
+│   │   ├───allcssfile.css
+│   │   └───...
+│   ├───images/
+│   │   ├───allmyimages.png
+│   │   └───...
+│   └───js/
+│       ├───alljsfile.js
+│       └───...
+│
+├───templates/             <-- client side  
+│   ├───account/
+│   │   ├───login.html
+│   │   ├───register.html
+│   │   └───menubar.html
+│   ├───authors/
+│   │   ├───base.html
+│   │   ├───profile.html
+│   │   └───...
+│   ├───admin/
+│   │   ├───file1.html
+│   │   └───file2.html
+│   ├───posts/
+│   │   ├───base.html
+│   │   └───...
+│   ├───403.html
+│   ├───404.html
+│   └───405.html
+│ 
+├───webapi/
+│   └───developing...
+├───__init__.py
+├───urls.py
+├───settings.py
+├───manage.py
+└───db.sqlite3
+
+```
+
