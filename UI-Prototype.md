@@ -1,4 +1,4 @@
-Use Figma(https://www.figma.com/) to create UI Prototype
+Use [Figma](https://www.figma.com/) to create UI Prototype
 * Home/Feed/Stream/Dashboard
 * Post Page
 * User Page
