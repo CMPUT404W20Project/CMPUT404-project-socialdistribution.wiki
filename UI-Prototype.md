@@ -4,8 +4,13 @@ Use [Bootstrap 4](https://getbootstrap.com/) to create UI Prototype
 * User Page
 * Server Admin page
 * Edit User Profile
-* Login (Done)
+* Login
+
+![login](images/login.png)
 
 * Register
+
+![register](images/register.png)
+
 * Create post
 * Edit post
