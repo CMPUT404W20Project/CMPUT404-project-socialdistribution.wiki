@@ -27,6 +27,8 @@ Client Side
 API
 =================
 
+**NOTE**: REST API calls may be prefixed. ie. `http://service_address/api/author/<userid>/posts/`
+
 `/friends/<userid>` - friend querying via POSTs
 
 `/author/<userid>/friends/<userid>` - friend2friend querying via GETs
