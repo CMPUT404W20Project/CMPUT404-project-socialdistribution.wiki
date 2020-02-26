@@ -115,8 +115,8 @@
   6. Set up timeline. 
       * Not enough time to discuss; follow up next meeting.
 
-</detail>
-
+</hr>
+</details>
 
 <details>
 
@@ -137,8 +137,7 @@
       * Not enough time to discuss; follow up next meeting.
       * Decided to meet one day during reading week. Those that cannot make it can phone in.
 
-
-</detail>
+</hr>
 
 Agenda:
 
@@ -151,3 +150,6 @@ Agenda:
         -Reading up on and implementing Django Rest framework.
         What is getting in your way or keeping you from doing your job?
         -Nothing at the moment.
+</detail>
+
+
