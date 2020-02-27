@@ -151,12 +151,12 @@ Agenda:
         What is getting in your way or keeping you from doing your job?
         -Nothing at the moment.
 </detail>
-
+</details>
 
 <details>
 
   <summary>
-    Meeting 3 [2020-02-12] - Discussing Tasks Assignments and Task 
+    Meeting 3 [2020-02-26] - Discussing Tasks Assignments and Task 
   </summary>
 
   <hr>
@@ -168,6 +168,7 @@ Agenda:
       - [ ] Read up on Django REST framework and update the team next meeting - **Will**
       - [ ] Implementing registration, authentication, and login - **Greg**
       - [ ] Implementing image upload and saving - **Amber**
+      - [ ] Make a model for friend status / friend requests - **Umar**
   2. 
 
 </hr>
@@ -178,6 +179,5 @@ Agenda:
         -Implemented viewing posts, commenting on posts.
         What are you working on until the next meeting?
         -Implementing registration, authentication, and login.
-        -Implementing 
 </detail>
 
