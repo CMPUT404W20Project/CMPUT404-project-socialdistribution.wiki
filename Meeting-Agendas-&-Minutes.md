@@ -153,3 +153,31 @@ Agenda:
 </detail>
 
 
+<details>
+
+  <summary>
+    Meeting 3 [2020-02-12] - Discussing Tasks Assignments and Task 
+  </summary>
+
+  <hr>
+
+  **Agenda**:
+  
+  1. Current Tasks
+      - [ ] Use [prototyping mockup tools] to develop initial UI mockup for web application - **Charlotte**
+      - [ ] Read up on Django REST framework and update the team next meeting - **Will**
+      - [ ] Implementing registration, authentication, and login - **Greg**
+      - [ ] Implementing image upload and saving - **Amber**
+  2. 
+
+</hr>
+
+Agenda:
+
+        What did you accomplish since the last meeting?
+        -Implemented viewing posts, commenting on posts.
+        What are you working on until the next meeting?
+        -Implementing registration, authentication, and login.
+        -Implementing 
+</detail>
+
