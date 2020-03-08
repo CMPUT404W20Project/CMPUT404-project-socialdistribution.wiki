@@ -41,18 +41,18 @@
 
 ** User Stories
    
-   - *As an author I want to make posts.    (done)*
-   - As an author I want to edit posts.
-   - As an author, posts I create can link to images.
+   - As an author I want to make posts. :ballot_box_with_check:
+   - As an author I want to edit posts.  :hammer:
+   - As an author, posts I create can link to images.  :hammer:
    - As a server admin, images can be hosted on my server.
-   - *As an author, posts I create be private to me     (done)*
-   - *As an author, posts I create be private to another author    (done)*
-   - *As an author, posts I create be private to my friends      (done)*
-   - *As an author, posts I create be private to friends of friends    (done)*
-   - *As an author, posts I create be private to only friends on my host    (done)*
-   - *As an author, posts I create can be public   (done)*
-   - *As an author, posts I make can be in simple plain text  (done)*
-   - As an author, posts I make can be in markdown (commonMark is good)
+   - As an author, posts I create be private to me     :ballot_box_with_check:
+   - As an author, posts I create be private to another author  :ballot_box_with_check:
+   - As an author, posts I create be private to my friends     :ballot_box_with_check:
+   - As an author, posts I create be private to friends of friends    :ballot_box_with_check:
+   - As an author, posts I create be private to only friends on my host    :ballot_box_with_check:
+   - As an author, posts I create can be public   :ballot_box_with_check:
+   - As an author, posts I make can be in simple plain text  :ballot_box_with_check:
+   - As an author, posts I make can be in markdown (commonMark is good)  :hammer:
    - As an author, I want a consistent identity per server
    - As a server admin, I want to host multiple authors on my server
    - As a server admin, I want to share or not share posts with users
@@ -61,30 +61,29 @@
      on other servers.
    - As an author, I want to pull in my github activity to my "stream"
    - As an author, I want to post posts to my "stream"
-   - As an author, I want to delete my own posts.
-   - As an author, I want to befriend local authors
-   - As an author, I want to befriend remote authors
+   - As an author, I want to delete my own posts.  
+   - As an author, I want to befriend local authors  :hammer:   
+   - As an author, I want to befriend remote authors    :hammer:
    - As an author, I want to feel safe about sharing images and
      posts with my friends -- images should not publicly accessible
      without authentication.
-   - As an author, I want un-befriend local and remote authors
+   - As an author, I want un-befriend local and remote authors    :hammer:
    - As an author, I want to be able to use my web-browser to manage
-     my profile
+     my profile  :hammer:
    - As an author, I want to be able to use my web-browser to manage/author
-     my posts
-   - *As a server admin, I want to be able add, modify, and remove*
-     *authors.    (done)*
+     my posts :hammer:
+   - As a server admin, I want to be able add, modify, and remove authors. :ballot_box_with_check:
    - As a server admin, I want to be able allow users to sign up but
-     require my OK to finally be on my server
+     require my OK to finally be on my server    :hammer:
    - As a server admin, I don't want to do heavy setup to get the
-     posts of my author's friends.
-   - As a server admin, I want a restful interface for most operations
-   - As an author, other authors cannot modify my data
-   - As an author, I want to comment on posts that I can access
-   - As an author, my server will know about my friends
+     posts of my author's friends.   
+   - As a server admin, I want a restful interface for most operations  :hammer: 
+   - As an author, other authors cannot modify my data :hammer: 
+   - As an author, I want to comment on posts that I can access   :hammer:  :ballot_box_with_check:
+   - As an author, my server will know about my friends    :hammer:
    - As an author, When I befriend someone it follows them, only when
-     the other authors befriends me do I count as a real friend.
-   - As an author, I want to know if I have friend requests.
+     the other authors befriends me do I count as a real friend.    :hammer:
+   - As an author, I want to know if I have friend requests.  :hammer:
    - As an author I should be able to browse the public posts of everyone
    - As an author I should be able to browse the posts of others depending on my status
    - As a server admin, I want to be able to add nodes to share with
