@@ -186,7 +186,7 @@
     - 1 mark
     - [ ] 4-5 CCIDs
     - [ ] 1 Github repo with a README and LICENSE
-*** Project Part 1
+*** Project Part 1   :rocket:
     - 10 Marks (scaled to 7 marks)
     - Code Base 3 marks
       - Excellent 3: Excellent effort. Relatively consistent. At least ½
