@@ -186,8 +186,8 @@
     - 1 mark
     - [ ] 4-5 CCIDs
     - [ ] 1 Github repo with a README and LICENSE
-*** Project Part 1   :rocket:
-    - 10 Marks (scaled to 7 marks)
+*** Project Part 1   
+    - 10 Marks (scaled to 7 marks)  :fire: :fire: :fire: :fire: :fire: :fire: :fire:
     - Code Base 3 marks
       - Excellent 3: Excellent effort. Relatively consistent. At least ½
         of the project implemented. Clean code
@@ -227,6 +227,7 @@
       - Satisfactory 0: Some good parts, some nasty parts
       - Unsatisfactory 0: Little effort went into documenting and
         designing the project
+   - :fire: :fire: :fire: :fire: :fire: :fire: :fire: :fire: :fire: :fire: :fire: :fire: :fire: :fire: :fire: :fire: :fire: :fire: :fire: :fire:
 *** Project Part 2: The web service 
     - 5 Marks
     - Web Service API & Documentation 1
