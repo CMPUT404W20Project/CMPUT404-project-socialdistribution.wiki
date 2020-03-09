@@ -45,11 +45,11 @@
    2. As an author I want to edit posts.  :hammer:
    3. As an author, posts I create can link to images.  :hammer:
    4. As a server admin, images can be hosted on my server.
-   5. As an author, posts I create be private to me     :ballot_box_with_check:
-   6. As an author, posts I create be private to another author  :ballot_box_with_check:
-   7. As an author, posts I create be private to my friends     :ballot_box_with_check:
-   8. As an author, posts I create be private to friends of friends    :ballot_box_with_check:
-   9. As an author, posts I create be private to only friends on my host    :ballot_box_with_check:
+   5. As an author, posts I create be private to me     :hammer:
+   6. As an author, posts I create be private to another author   :hammer:
+   7. As an author, posts I create be private to my friends      :hammer:
+   8. As an author, posts I create be private to friends of friends    :hammer:
+   9. As an author, posts I create be private to only friends on my host   :hammer:
    10. As an author, posts I create can be public   :ballot_box_with_check:
    11. As an author, posts I make can be in simple plain text  :ballot_box_with_check:
    12. As an author, posts I make can be in markdown (commonMark is good)  :hammer:
