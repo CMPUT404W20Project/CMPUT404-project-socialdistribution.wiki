@@ -1,109 +1,172 @@
-## API Endpoints
+# API Endpoints
 
 [`/api/posts`](#/api/posts) - General post endpoint. Get existing posts and create new posts.
 
-[`/api/posts/<uuid:post_id>`](google.com) - Specific post endpoint. Get, update, or delete one specific post.
+[`/api/posts/<uuid:post_id>`](#/api/posts/<uuid:post_id>) - Specific post endpoint. Get, update, or delete one specific post.
 
-`/api/posts/<uuid:post_id>/comments` - Post comments endpoint. Get the comments for a post.
+[`/api/posts/<uuid:post_id>/comments`](#/api/posts/<uuid:post_id>/comments) - Post comments endpoint. Get the comments for a post.
 
-`/api/author/<uuid:author_id>/posts` - Author posts endpoint. Get the posts of a specific author.
+[`/api/author/<uuid:author_id>/posts`](#/api/author/<uuid:author_id>/posts) - Author posts endpoint. Get the posts of a specific author.
 
-a
+***
+<a name="/api/posts"></a>
+## `/api/posts`
+***
+**Description:** Get all public posts on our node.
 
-a
+**Method:** `GET`
 
-a
+**Body:** None
 
-a
+**Response:** JSON containing all public posts on our node (non-paginated for now).
 
-a
+**Example Response:**
 
-a
-a
+```
+{
+    "query": "posts",
+    "count": 2,
+    "size": "IMPLEMENT PAGINATION",
+    "next": "IMPLEMENT PAGINATION",
+    "previous": "IMPLEMENT PAGINATION",
+    "posts": [
+        {
+            "title": "test_title",
+            "source": "POST HAS NO ATTRIBUTE SOURCE",
+            "origin": "POST HAS NO ATTRIBUTE ORIGIN",
+            "description": "test_description",
+            "contentType": "text/plain",
+            "content": "POST HAS NO ATTRIBUTE CONTENT",
+            "author": {
+                "id": "d2727f89-dcd4-40ef-b269-155202a3dbcc",
+                "url": "http://localhost/author/d2727f89-dcd4-40ef-b269-155202a3dbcc",
+                "host": "http://localhost",
+                "displayName": "wfenton",
+                "github": "http://github.com/willfenton"
+            },
+            "categories": [
+                "web",
+                "tutorial"
+            ],
+            "count": 1,
+            "size": "IMPLEMENT PAGINATION",
+            "next": "IMPLEMENT PAGINATION",
+            "comments": [
+                {
+                    "author": {
+                        "id": "d2727f89-dcd4-40ef-b269-155202a3dbcc",
+                        "url": "http://localhost/author/d2727f89-dcd4-40ef-b269-155202a3dbcc",
+                        "host": "http://localhost",
+                        "displayName": "wfenton",
+                        "github": "http://github.com/willfenton"
+                    },
+                    "comment": "This is a nice post!",
+                    "contentType": "text/plain",
+                    "published": "2020-03-08T19:12:37.182690+00:00",
+                    "id": "a5701158-ff9a-4c8f-8ddc-48e58733c938"
+                }
+            ],
+            "published": "2020-02-12T00:00:00+00:00",
+            "id": "069de153-f00e-42f8-9597-dd71b50d53b5",
+            "visibility": "PUBLIC",
+            "visibleTo": "n/a",
+            "unlisted": true
+        },
+        {
+            "title": "Post Title",
+            "source": "POST HAS NO ATTRIBUTE SOURCE",
+            "origin": "POST HAS NO ATTRIBUTE ORIGIN",
+            "description": "Post Description",
+            "contentType": "PUBLIC",
+            "content": "POST HAS NO ATTRIBUTE CONTENT",
+            "author": {
+                "id": "d2727f89-dcd4-40ef-b269-155202a3dbcc",
+                "url": "http://localhost/author/d2727f89-dcd4-40ef-b269-155202a3dbcc",
+                "host": "http://localhost",
+                "displayName": "wfenton",
+                "github": "http://github.com/willfenton"
+            },
+            "categories": [
+                "web",
+                "tutorial"
+            ],
+            "count": 0,
+            "size": "IMPLEMENT PAGINATION",
+            "next": "IMPLEMENT PAGINATION",
+            "comments": [],
+            "published": "2020-02-12T00:00:00+00:00",
+            "id": "ade63673-a44f-4df3-a1ff-919ee8fb3552",
+            "visibility": "PUBLIC",
+            "visibleTo": null,
+            "unlisted": true
+        }
+    ]
+}
+```
 
-a
+***
+**Description:** Create a post. NOTE: No way to specify author at the moment. Author is randomly selected.
 
-a
-a
+**Method:** `PUT` or `POST`
 
-a
+**Body:** JSON containing the post to be created.
 
-a
-a
+**Example Body:** 
 
-a
+```
+{
+    "title": "Post to be created",
+    "description": "I POSTed to /api/posts to create this",
+    "contentType": "text/plain",
+    "content": "Post Content",
+    "categories": [],
+    "visibility": "PRIVATE",
+    "unlisted": true
+}
+``` 
 
-a
-a
+**Response:** JSON of the post which you created (after being inserted into the database, so it has more fields than the request body).
 
-a
+**Example Response:**
 
-a
-a
+```
+{
+    "title": "POST post creation",
+    "source": "POST HAS NO ATTRIBUTE SOURCE",
+    "origin": "POST HAS NO ATTRIBUTE ORIGIN",
+    "description": "I posted to /api/posts to create this",
+    "contentType": "text/plain",
+    "content": "POST HAS NO ATTRIBUTE CONTENT",
+    "author": {
+        "id": "d2727f89-dcd4-40ef-b269-155202a3dbcc",
+        "url": "http://localhost/author/d2727f89-dcd4-40ef-b269-155202a3dbcc",
+        "host": "http://localhost",
+        "displayName": "wfenton",
+        "github": "http://github.com/willfenton"
+    },
+    "categories": [
+        "web",
+        "tutorial"
+    ],
+    "count": 0,
+    "size": "IMPLEMENT PAGINATION",
+    "next": "IMPLEMENT PAGINATION",
+    "comments": [],
+    "published": "2020-03-09T20:17:13.748",
+    "id": "4ca6f90b-1403-45f9-a262-6d6705cb4272",
+    "visibility": "PRIVATE",
+    "visibleTo": null,
+    "unlisted": true
+}
+```
 
-a
-
-a
-a
-
-a
-
-a
-a
-
-a
-
-a
-a
-
-a
-
-a
-a
-
-a
-
-a
-a
-
-a
-
-a
-a
-
-a
-
-a
-a
-
-a
-
-a
-a
-
-a
-
-a
-a
-
-a
-
-a
-a
-
-a
-
-a
-a
-
-a
-
-a
-a
-
-a
-
-a
+<a name="/api/posts/<uuid:post_id>"></a>
+## `/api/posts/<uuid:post_id>`
 
 
-# `/api/posts`
+<a name="/api/posts/<uuid:post_id>/comments"></a>
+## `/api/posts/<uuid:post_id>/comments`
+
+
+<a name="/api/author/<uuid:author_id>/posts"></a>
+## `/api/author/<uuid:author_id>/posts`
