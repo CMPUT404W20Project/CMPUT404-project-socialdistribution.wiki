@@ -1,17 +1,26 @@
 # API Endpoints
 
 [`/api/posts`](#/api/posts) - General post endpoint. Get existing posts and create new posts.
+* [Get all public posts](#get-public-posts)
+* [Create a post](#create-post)
 
 [`/api/posts/<uuid:post_id>`](#/api/posts/<uuid:post_id>) - Specific post endpoint. Get, update, or delete one specific post.
+* [Get a specific post](#get-specific-post)
+* [Update a specific post](#update-specific-post)
+* [Delete a specific post](#delete-specific-post)
 
 [`/api/posts/<uuid:post_id>/comments`](#/api/posts/<uuid:post_id>/comments) - Post comments endpoint. Get the comments for a post.
+* [Get the comments on a post](#get-post-comments)
 
 [`/api/author/<uuid:author_id>/posts`](#/api/author/<uuid:author_id>/posts) - Author posts endpoint. Get the posts of a specific author.
+* [Get an author's public posts](#get-author-posts)
 
 ***
 <a name="/api/posts"></a>
 ## `/api/posts`
 ***
+
+<a name="get-public-posts"></a>
 **Description:** Get all public posts on our node.
 
 **Method:** `GET`
@@ -105,6 +114,7 @@
 ```
 
 ***
+<a name="create-post"></a>
 **Description:** Create a post. NOTE: No way to specify author at the moment. Author is randomly selected.
 
 **Method:** `PUT` or `POST`
@@ -165,6 +175,7 @@
 ## `/api/posts/<uuid:post_id>`
 ***
 
+<a name="get-specific-post"></a>
 **Description:** Get one specific post on our node.
 
 **Method:** `GET`
@@ -225,6 +236,7 @@
 
 ***
 
+<a name="update-specific-post"></a>
 **Description:** Update one specific post on our node.
 
 **Method:** `PUT`
@@ -285,7 +297,7 @@
 ```
 
 ***
-
+<a name="delete-specific-post"></a>
 **Description:** Delete one specific post on our node.
 
 **Method:** `DELETE`
@@ -299,6 +311,7 @@
 ## `/api/posts/<uuid:post_id>/comments`
 ***
 
+<a name="get-post-comments"></a>
 **Description:** Get the comments of a post on our node.
 
 **Method:** `GET`
@@ -339,6 +352,7 @@
 ## `/api/author/<uuid:author_id>/posts`
 ***
 
+<a name="get-author-posts"></a>
 **Description:** Get publicly visible posts from one author on our node.
 
 **Method:** `GET`
