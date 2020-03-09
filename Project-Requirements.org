@@ -51,7 +51,7 @@
    8. As an author, posts I create be private to friends of friends    :hammer:   - Greg & Umer 
    9. As an author, posts I create be private to only friends on my host   :hammer:   - Greg & Umer 
    10. As an author, posts I create can be public   :hammer:   - Greg & Umber 
-   11. As an author, posts I make can be in simple plain text  :ballot_box_with_check:
+   11. As an author, posts I make can be in simple plain text  :ballot_box_with_check:  - Xiaole
    12. As an author, posts I make can be in markdown (commonMark is good)  :hammer:  --- Amber 
    13. As an author, I want a consistent identity per server    :hammer:   - Greg & Umer 
    14. As a server admin, I want to host multiple authors on my server     :hammer:   - Greg & Umer 
@@ -121,35 +121,35 @@
 
 ** Requirements :fire: Total 19, need 10 for part 1
 
-   - [ :hammer: ] Implement the webservice as described in the user stories
-   - [ :hammer: ] Provide a webservice interface that is restful
-   - [ :hammer:] Provide a web UI interface that is usable
+   - [ :hammer: ] Implement the webservice as described in the user stories  - Team
+   - [ :ballot_box_with_check: ] Provide a webservice interface that is restful   --Will
+   - [ :ballot_box_with_check: ] Provide a web UI interface that is usable - Xiaole
    - [ :lock: ] Prove your project by connecting with at least 2 other
      groups.   
    - [ :lock: ] Make a video demo of your blog (desktop-recorder is ok)  
    - [ :lock: ] Make a presentation about your blog  
    - [ :lock:] Follow the guidelines in the example-article.json for the
      URLs and services
-   - [ :hammer: ] friend querying via POSTs to http://service/friends/userid
-   - [ :hammer: ] friend2friend querying via GETs to http://service/author/<userid>/friends/<userid>
-   - [ :hammer: ] implement author profiles via http://service/author/userid
-   - [ ] Enforce some authentication
+   - [ :hammer: ] friend querying via POSTs to http://service/friends/userid  --Will
+   - [ :hammer: ] friend2friend querying via GETs to http://service/author/<userid>/friends/<userid> --Will
+   - [ :ballot_box_with_check: ] implement author profiles via http://service/author/userid   -Xiaole service: hostname
+   - [ :hammer: ] Enforce some authentication  -Umber & Greg
      - Consider HTTP Basic Auth
-   - [  :hammer:] implement a restful API for http://service/posts/postid
+   - [ 90% :hammer:] implement a restful API for http://service/posts/postid  -Will
      - a PUT should insert/update a post
      - a POST should insert the post 
      - a GET with a postfixed "postid" should return the post
      - a GET without a postfixed "postid" should return a list of all "PUBLIC" visibility posts on your node
      - implement an alias http://service/posts/postid for Winter 2015 term projects.
    - [ ] FOAF verification involves the 3 hosts of the 3 friends
-     A->B->C assuming A B C reside on different hosts.
-   - [ :hammer:] Allow users to accept or reject friend requests
+     A->B->C assuming A B C reside on different hosts.   🔒 
+   - [ :hammer:] Allow users to accept or reject friend requests  -Umber, Xiaole (UI)
    - [ :hammer:] friend requests can be made by POSTing a friend request to 
-     http://service/friendrequest
-   - [ :hammer:] http://service/author/posts (posts that are visible to the currently authenticated user)
-   - [ :hammer: ] http://service/author/{AUTHOR_ID}/posts (all posts made by {AUTHOR_ID} visible to the currently authenticated user)
-   - [ :hammer: ] Images get the same protection that posts get as they are POSTS   
-   - [ :hammer:] example-article.json is adhered to.
+     http://service/friendrequest  -Will
+   - [ :hammer:] http://service/author/posts (posts that are visible to the currently authenticated user) -Will
+   - [ :ballot_box_with_check: ] http://service/author/{AUTHOR_ID}/posts (all posts made by {AUTHOR_ID} visible to the currently authenticated user)   - Will
+   - [ :hammer: ] Images get the same protection that posts get as they are POSTS   -Amber
+   - [ 🔒 ] example-article.json is adhered to.
 ** Take-aways
    - [ ] 1 Working Website
    - [ ] 1 Github git repo
