@@ -1,18 +1,18 @@
 # API Endpoints
 
-[`/api/posts`](#/api/posts) - General post endpoint. Get existing posts and create new posts.
+[`/api/posts`](#/api/posts) - General post endpoint.
 * [Get all public posts](#get-public-posts)
 * [Create a post](#create-post)
 
-[`/api/posts/<uuid:post_id>`](#/api/posts/<uuid:post_id>) - Specific post endpoint. Get, update, or delete one specific post.
+[`/api/posts/<uuid:post_id>`](#/api/posts/<uuid:post_id>) - Specific post endpoint.
 * [Get a specific post](#get-specific-post)
 * [Update a specific post](#update-specific-post)
 * [Delete a specific post](#delete-specific-post)
 
-[`/api/posts/<uuid:post_id>/comments`](#/api/posts/<uuid:post_id>/comments) - Post comments endpoint. Get the comments for a post.
+[`/api/posts/<uuid:post_id>/comments`](#/api/posts/<uuid:post_id>/comments) - Specific post comments endpoint.
 * [Get the comments on a post](#get-post-comments)
 
-[`/api/author/<uuid:author_id>/posts`](#/api/author/<uuid:author_id>/posts) - Author posts endpoint. Get the posts of a specific author.
+[`/api/author/<uuid:author_id>/posts`](#/api/author/<uuid:author_id>/posts) - Author posts endpoint.
 * [Get an author's public posts](#get-author-posts)
 
 ***
