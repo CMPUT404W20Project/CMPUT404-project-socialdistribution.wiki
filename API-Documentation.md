@@ -160,13 +160,245 @@
 }
 ```
 
+***
 <a name="/api/posts/<uuid:post_id>"></a>
 ## `/api/posts/<uuid:post_id>`
+***
 
+**Description:** Get one specific post on our node.
 
+**Method:** `GET`
+
+**Body:** None
+
+**Response:** JSON of the post specified. 404 if that post doesn't exist.
+
+**Example Response:**
+
+```
+{
+    "query": "posts",
+    "post": {
+        "title": "test_title",
+        "source": "POST HAS NO ATTRIBUTE SOURCE",
+        "origin": "POST HAS NO ATTRIBUTE ORIGIN",
+        "description": "test_description",
+        "contentType": "text/plain",
+        "content": "POST HAS NO ATTRIBUTE CONTENT",
+        "author": {
+            "id": "d2727f89-dcd4-40ef-b269-155202a3dbcc",
+            "url": "http://localhost/author/d2727f89-dcd4-40ef-b269-155202a3dbcc",
+            "host": "http://localhost",
+            "displayName": "wfenton",
+            "github": "http://github.com/willfenton"
+        },
+        "categories": [
+            "web",
+            "tutorial"
+        ],
+        "count": 1,
+        "size": "IMPLEMENT PAGINATION",
+        "next": "IMPLEMENT PAGINATION",
+        "comments": [
+            {
+                "author": {
+                    "id": "d2727f89-dcd4-40ef-b269-155202a3dbcc",
+                    "url": "http://localhost/author/d2727f89-dcd4-40ef-b269-155202a3dbcc",
+                    "host": "http://localhost",
+                    "displayName": "wfenton",
+                    "github": "http://github.com/willfenton"
+                },
+                "comment": "This is a nice post!",
+                "contentType": "text/plain",
+                "published": "2020-03-08T19:12:37.182Z",
+                "id": "a5701158-ff9a-4c8f-8ddc-48e58733c938"
+            }
+        ],
+        "published": "2020-02-12T00:00:00+00:00",
+        "id": "069de153-f00e-42f8-9597-dd71b50d53b5",
+        "visibility": "PUBLIC",
+        "visibleTo": "n/a",
+        "unlisted": true
+    }
+}
+```
+
+***
+
+**Description:** Update one specific post on our node.
+
+**Method:** `PUT`
+
+**Body:** JSON of the new post details.
+
+**Example Body:**
+
+```
+{
+    "title": "Updated Post Title",
+    "description": "Updated Post Description",
+    "contentType": "text/plain",
+    "content" : "Post Content",
+    "categories": [
+        "web",
+        "tutorial"
+    ],
+    "published": "2020-01-13T00:00:00Z",
+    "visibility": "PUBLIC",
+    "unlisted": false
+}
+```
+
+**Response:** JSON of the specified post, after updating. 
+
+**Example Response:**
+
+```
+{
+    "title": "Updated Post Title",
+    "source": "POST HAS NO ATTRIBUTE SOURCE",
+    "origin": "POST HAS NO ATTRIBUTE ORIGIN",
+    "description": "Updated Post Description",
+    "contentType": "text/plain",
+    "content": "POST HAS NO ATTRIBUTE CONTENT",
+    "author": {
+        "id": "d2727f89-dcd4-40ef-b269-155202a3dbcc",
+        "url": "http://localhost/author/d2727f89-dcd4-40ef-b269-155202a3dbcc",
+        "host": "http://localhost",
+        "displayName": "wfenton",
+        "github": "http://github.com/willfenton"
+    },
+    "categories": [
+        "web",
+        "tutorial"
+    ],
+    "count": 0,
+    "size": "IMPLEMENT PAGINATION",
+    "next": "IMPLEMENT PAGINATION",
+    "comments": [],
+    "published": "2020-01-13T00:00:00Z",
+    "id": "f266b0ca-bf27-47c3-9108-01d29d728f57",
+    "visibility": "PUBLIC",
+    "visibleTo": null,
+    "unlisted": false
+}
+```
+
+***
+
+**Description:** Delete one specific post on our node.
+
+**Method:** `DELETE`
+
+**Body:** None
+
+**Response:** "Post deleted"
+
+***
 <a name="/api/posts/<uuid:post_id>/comments"></a>
 ## `/api/posts/<uuid:post_id>/comments`
+***
 
+**Description:** Get the comments of a post on our node.
 
+**Method:** `GET`
+
+**Body:** None
+
+**Response:** JSON containing the comments of the specified post. 404 if post doesn't exist.
+
+**Example Response:**
+
+```
+{
+    "query": "comments",
+    "count": 1,
+    "size": "IMPLEMENT PAGINATION",
+    "next": "IMPLEMENT PAGINATION",
+    "previous": "IMPLEMENT PAGINATION",
+    "comments": [
+        {
+            "author": {
+                "id": "d2727f89-dcd4-40ef-b269-155202a3dbcc",
+                "url": "http://localhost/author/d2727f89-dcd4-40ef-b269-155202a3dbcc",
+                "host": "http://localhost",
+                "displayName": "wfenton",
+                "github": "http://github.com/willfenton"
+            },
+            "comment": "This is a nice post!",
+            "contentType": "text/plain",
+            "published": "2020-03-08T19:12:37.182Z",
+            "id": "a5701158-ff9a-4c8f-8ddc-48e58733c938"
+        }
+    ]
+}
+```
+
+***
 <a name="/api/author/<uuid:author_id>/posts"></a>
 ## `/api/author/<uuid:author_id>/posts`
+***
+
+**Description:** Get publicly visible posts from one author on our node.
+
+**Method:** `GET`
+
+**Body:** None
+
+**Response:** JSON containing public posts by the specified author. 404 if author doesn't exist.
+
+**Example Response:**
+
+```
+{
+    "query": "posts",
+    "count": 1,
+    "size": "IMPLEMENT PAGINATION",
+    "next": "IMPLEMENT PAGINATION",
+    "previous": "IMPLEMENT PAGINATION",
+    "posts": [
+        {
+            "title": "test_title",
+            "source": "POST HAS NO ATTRIBUTE SOURCE",
+            "origin": "POST HAS NO ATTRIBUTE ORIGIN",
+            "description": "test_description",
+            "contentType": "text/plain",
+            "content": "POST HAS NO ATTRIBUTE CONTENT",
+            "author": {
+                "id": "d2727f89-dcd4-40ef-b269-155202a3dbcc",
+                "url": "http://localhost/author/d2727f89-dcd4-40ef-b269-155202a3dbcc",
+                "host": "http://localhost",
+                "displayName": "wfenton",
+                "github": "http://github.com/willfenton"
+            },
+            "categories": [
+                "web",
+                "tutorial"
+            ],
+            "count": 1,
+            "size": "IMPLEMENT PAGINATION",
+            "next": "IMPLEMENT PAGINATION",
+            "comments": [
+                {
+                    "author": {
+                        "id": "d2727f89-dcd4-40ef-b269-155202a3dbcc",
+                        "url": "http://localhost/author/d2727f89-dcd4-40ef-b269-155202a3dbcc",
+                        "host": "http://localhost",
+                        "displayName": "wfenton",
+                        "github": "http://github.com/willfenton"
+                    },
+                    "comment": "This is a nice post!",
+                    "contentType": "text/plain",
+                    "published": "2020-03-08T19:12:37.182Z",
+                    "id": "a5701158-ff9a-4c8f-8ddc-48e58733c938"
+                }
+            ],
+            "published": "2020-02-12T00:00:00Z",
+            "id": "069de153-f00e-42f8-9597-dd71b50d53b5",
+            "visibility": "PUBLIC",
+            "visibleTo": "n/a",
+            "unlisted": true
+        }
+    ]
+}
+```
