@@ -128,7 +128,7 @@
      groups.   
    - [ :lock: ] Make a video demo of your blog (desktop-recorder is ok)  
    - [ :lock: ] Make a presentation about your blog  
-   - [ :hammer:] Follow the guidelines in the example-article.json for the
+   - [ :lock:] Follow the guidelines in the example-article.json for the
      URLs and services
    - [ :hammer: ] friend querying via POSTs to http://service/friends/userid
    - [ :hammer: ] friend2friend querying via GETs to http://service/author/<userid>/friends/<userid>
