@@ -39,63 +39,63 @@
    - You make collaborate/consult with other groups in order to get
      your webservices to integrate with each other
 
-** User Stories
+** User Stories  :fire: Total:42   Need at least 21 for part1
    
-   - As an author I want to make posts. :ballot_box_with_check:
-   - As an author I want to edit posts.  :hammer:
-   - As an author, posts I create can link to images.  :hammer:
-   - As a server admin, images can be hosted on my server.
-   - As an author, posts I create be private to me     :ballot_box_with_check:
-   - As an author, posts I create be private to another author  :ballot_box_with_check:
-   - As an author, posts I create be private to my friends     :ballot_box_with_check:
-   - As an author, posts I create be private to friends of friends    :ballot_box_with_check:
-   - As an author, posts I create be private to only friends on my host    :ballot_box_with_check:
-   - As an author, posts I create can be public   :ballot_box_with_check:
-   - As an author, posts I make can be in simple plain text  :ballot_box_with_check:
-   - As an author, posts I make can be in markdown (commonMark is good)  :hammer:
-   - As an author, I want a consistent identity per server
-   - As a server admin, I want to host multiple authors on my server
-   - As a server admin, I want to share or not share posts with users
+   1. As an author I want to make posts. :ballot_box_with_check:
+   2. As an author I want to edit posts.  :hammer:
+   3. As an author, posts I create can link to images.  :hammer:
+   4. As a server admin, images can be hosted on my server.
+   5. As an author, posts I create be private to me     :ballot_box_with_check:
+   6. As an author, posts I create be private to another author  :ballot_box_with_check:
+   7. As an author, posts I create be private to my friends     :ballot_box_with_check:
+   8. As an author, posts I create be private to friends of friends    :ballot_box_with_check:
+   9. As an author, posts I create be private to only friends on my host    :ballot_box_with_check:
+   10. As an author, posts I create can be public   :ballot_box_with_check:
+   11. As an author, posts I make can be in simple plain text  :ballot_box_with_check:
+   12. As an author, posts I make can be in markdown (commonMark is good)  :hammer:
+   13. As an author, I want a consistent identity per server
+   14. As a server admin, I want to host multiple authors on my server
+   15. As a server admin, I want to share or not share posts with users
      on other servers.
-   - As a server admin, I want to share or not share images with users
+   16. As a server admin, I want to share or not share images with users
      on other servers.
-   - As an author, I want to pull in my github activity to my "stream"
-   - As an author, I want to post posts to my "stream"
-   - As an author, I want to delete my own posts.  
-   - As an author, I want to befriend local authors  :hammer:   
-   - As an author, I want to befriend remote authors    :hammer:
-   - As an author, I want to feel safe about sharing images and
+   17. As an author, I want to pull in my github activity to my "stream"
+   18. As an author, I want to post posts to my "stream"
+   19. As an author, I want to delete my own posts.  
+   20. As an author, I want to befriend local authors  :hammer:   
+   21. As an author, I want to befriend remote authors    :hammer:
+   22. As an author, I want to feel safe about sharing images and
      posts with my friends -- images should not publicly accessible
      without authentication.
-   - As an author, I want un-befriend local and remote authors    :hammer:
-   - As an author, I want to be able to use my web-browser to manage
+   23. As an author, I want un-befriend local and remote authors    :hammer:
+   24. As an author, I want to be able to use my web-browser to manage
      my profile  :hammer:
-   - As an author, I want to be able to use my web-browser to manage/author
+   25. As an author, I want to be able to use my web-browser to manage/author
      my posts :hammer:
-   - As a server admin, I want to be able add, modify, and remove authors. :ballot_box_with_check:
-   - As a server admin, I want to be able allow users to sign up but
+   26. As a server admin, I want to be able add, modify, and remove authors. :ballot_box_with_check:
+   27. As a server admin, I want to be able allow users to sign up but
      require my OK to finally be on my server    :hammer:
-   - As a server admin, I don't want to do heavy setup to get the
+   28. As a server admin, I don't want to do heavy setup to get the
      posts of my author's friends.   
-   - As a server admin, I want a restful interface for most operations  :hammer: 
-   - As an author, other authors cannot modify my data :hammer: 
-   - As an author, I want to comment on posts that I can access   :hammer:  :ballot_box_with_check:
-   - As an author, my server will know about my friends    :hammer:
-   - As an author, When I befriend someone it follows them, only when
+   29. As a server admin, I want a restful interface for most operations  :hammer: 
+   30. As an author, other authors cannot modify my data :hammer: 
+   31. As an author, I want to comment on posts that I can access   :hammer:  :ballot_box_with_check:
+   32. As an author, my server will know about my friends    :hammer:
+   33. As an author, When I befriend someone it follows them, only when
      the other authors befriends me do I count as a real friend.    :hammer:
-   - As an author, I want to know if I have friend requests.  :hammer:
-   - As an author I should be able to browse the public posts of everyone
-   - As an author I should be able to browse the posts of others depending on my status
-   - As a server admin, I want to be able to add nodes to share with
-   - As a server admin, I want to be able to remove nodes and stop
+   34. As an author, I want to know if I have friend requests.  :hammer:
+   35. As an author I should be able to browse the public posts of everyone
+   36. As an author I should be able to browse the posts of others depending on my status
+   37. As a server admin, I want to be able to add nodes to share with
+   38. As a server admin, I want to be able to remove nodes and stop
      sharing with them.
-   - As a server admin, I can limit nodes connecting to me via
+   39. As a server admin, I can limit nodes connecting to me via
      authentication.
-   - As a server admin, node to node connections can be authenticated
+   40. As a server admin, node to node connections can be authenticated
      with HTTP Basic Auth
-   - As a server admin, I can disable the node to node interfaces for
+   41. As a server admin, I can disable the node to node interfaces for
      connections that are not authenticated!
-   - As an author, I want to be able to make posts that are unlisted,
+   42. As an author, I want to be able to make posts that are unlisted,
      that are publicly shareable by URI alone (or for embedding images)
 ** Main Concepts
    - Author
@@ -119,7 +119,7 @@
    - FOAF
      - Friend of a friend
 
-** Requirements
+** Requirements :fire: Total 19, need 10 for part 1
 
    - [ :hammer: ] Implement the webservice as described in the user stories
    - [ :hammer: ] Provide a webservice interface that is restful
@@ -187,6 +187,7 @@
     - [ ] 4-5 CCIDs
     - [ ] 1 Github repo with a README and LICENSE
 *** Project Part 1   
+Minimum 31 user stories & requirements required. Each team member should work evenly and take ~ 6.5 work from the user stories and requirements part.  
     - 10 Marks (scaled to 7 marks)  :fire: :fire: :fire: :fire: :fire: :fire: :fire:
     - Code Base 3 marks
       - Excellent 3: Excellent effort. Relatively consistent. At least ½
