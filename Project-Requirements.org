@@ -53,8 +53,8 @@
    10. As an author, posts I create can be public   :hammer:   - Greg & Umer 
    11. As an author, posts I make can be in simple plain text  :ballot_box_with_check:  - Xiaole
    12. As an author, posts I make can be in markdown (commonMark is good) :hammer: :ballot_box_with_check:  --- Amber 
-   13. As an author, I want a consistent identity per server    :hammer:   - Greg & Umer 
-   14. As a server admin, I want to host multiple authors on my server     :hammer:   - Greg & Umer 
+   13. As an author, I want a consistent identity per server    :ballot_box_with_check:   - Greg & Umer 
+   14. As a server admin, I want to host multiple authors on my server     :ballot_box_with_check:   - Greg & Umer 
    15. As a server admin, I want to share or not share posts with users
      on other servers.   🔒 
    16. As a server admin, I want to share or not share images with users
@@ -74,7 +74,7 @@
      my posts :ballot_box_with_check:  -- Xiaole
    26. As a server admin, I want to be able add, modify, and remove authors. :ballot_box_with_check:
    27. As a server admin, I want to be able allow users to sign up but
-     require my OK to finally be on my server    :hammer: - Greg & Umer
+     require my OK to finally be on my server    :ballot_box_with_check: - Greg & Umer
    28. As a server admin, I don't want to do heavy setup to get the
      posts of my author's friends.   🔒  should not hard to add another note
    29. As a server admin, I want a restful interface for most operations  :hammer: -- Will
