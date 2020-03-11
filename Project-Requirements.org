@@ -84,7 +84,7 @@
    33. As an author, When I befriend someone it follows them, only when
      the other authors befriends me do I count as a real friend.   :hammer: :ballot_box_with_check:
    34. As an author, I want to know if I have friend requests.  :ballot_box_with_check: - Xiaole  ui for friends.
-   35. As an author I should be able to browse the public posts of everyone :hammer: -Amber
+   35. As an author I should be able to browse the public posts of everyone :ballot_box_with_check: -Amber
    36. As an author I should be able to browse the posts of others depending on my status  :hammer:  -Umer & Greg
    37. As a server admin, I want to be able to add nodes to share with  🔒 
    38. As a server admin, I want to be able to remove nodes and stop
@@ -96,7 +96,7 @@
    41. As a server admin, I can disable the node to node interfaces for
      connections that are not authenticated!  🔒 
    42. As an author, I want to be able to make posts that are unlisted,
-     that are publicly shareable by URI alone (or for embedding images)  🔨 - Amber
+     that are publicly shareable by URI alone (or for embedding images) :ballot_box_with_check: - Amber
 ** Main Concepts
    - Author
      - makes posts
