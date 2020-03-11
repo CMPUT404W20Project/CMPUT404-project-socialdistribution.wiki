@@ -41,7 +41,7 @@
 
 ** User Stories  :fire: Total:42   Need at least 21 for part1
    
-   1. As an author I want to make posts. :ballot_box_with_check:   - Xiaole & Umber
+   1. As an author I want to make posts. :ballot_box_with_check:   - Xiaole & Umer
    2. As an author I want to edit posts.  :hammer:  --- Amber
    3. As an author, posts I create can link to images. :hammer: :ballot_box_with_check:  --- Amber
    4. As a server admin, images can be hosted on my server.
