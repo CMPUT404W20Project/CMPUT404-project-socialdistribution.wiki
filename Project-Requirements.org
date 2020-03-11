@@ -43,7 +43,7 @@
    
    1. As an author I want to make posts. :ballot_box_with_check:   - Xiaole & Umber
    2. As an author I want to edit posts.  :hammer:  --- Amber
-   3. As an author, posts I create can link to images.  :ballot_box_with_check: :hammer:   --- Amber
+   3. As an author, posts I create can link to images. :hammer: :ballot_box_with_check:  --- Amber
    4. As a server admin, images can be hosted on my server.
    5. As an author, posts I create be private to me     :hammer: - Greg & Umer 
    6. As an author, posts I create be private to another author   :hammer:  - Greg & Umer 
@@ -52,7 +52,7 @@
    9. As an author, posts I create be private to only friends on my host   :hammer:   - Greg & Umer 
    10. As an author, posts I create can be public   :hammer:   - Greg & Umber 
    11. As an author, posts I make can be in simple plain text  :ballot_box_with_check:  - Xiaole
-   12. As an author, posts I make can be in markdown (commonMark is good)  :ballot_box_with_check: :hammer:  --- Amber 
+   12. As an author, posts I make can be in markdown (commonMark is good) :hammer: :ballot_box_with_check:  --- Amber 
    13. As an author, I want a consistent identity per server    :hammer:   - Greg & Umer 
    14. As a server admin, I want to host multiple authors on my server     :hammer:   - Greg & Umer 
    15. As a server admin, I want to share or not share posts with users
@@ -77,7 +77,7 @@
      require my OK to finally be on my server    :hammer: - Greg & Umer
    28. As a server admin, I don't want to do heavy setup to get the
      posts of my author's friends.   🔒  should not hard to add another note
-   29. As a server admin, I want a restful interface for most operations  :hammer: --will
+   29. As a server admin, I want a restful interface for most operations  :hammer: -- Will
    30. As an author, other authors cannot modify my data :hammer:  -Greg & Umer
    31. As an author, I want to comment on posts that I can access   :hammer:  :ballot_box_with_check:
    32. As an author, my server will know about my friends    :ballot_box_with_check:  have the model
