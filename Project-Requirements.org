@@ -50,7 +50,7 @@
    7. As an author, posts I create be private to my friends      :hammer:   - Greg & Umer 
    8. As an author, posts I create be private to friends of friends    :hammer:   - Greg & Umer 
    9. As an author, posts I create be private to only friends on my host   :hammer:   - Greg & Umer 
-   10. As an author, posts I create can be public   :hammer:   - Greg & Umber 
+   10. As an author, posts I create can be public   :hammer:   - Greg & Umer 
    11. As an author, posts I make can be in simple plain text  :ballot_box_with_check:  - Xiaole
    12. As an author, posts I make can be in markdown (commonMark is good) :hammer: :ballot_box_with_check:  --- Amber 
    13. As an author, I want a consistent identity per server    :hammer:   - Greg & Umer 
