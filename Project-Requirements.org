@@ -61,7 +61,7 @@
      on other servers.  🔒 
    17. As an author, I want to pull in my github activity to my "stream"  🔒 
    18. As an author, I want to post posts to my "stream"   :hammer: --Umer
-   19. As an author, I want to delete my own posts.  :hammer: -- Xiaole make call from api
+   19. As an author, I want to delete my own posts.  :ballot_box_with_check: -- Xiaole make call from api
    20. As an author, I want to befriend local authors  :hammer:   -Umber
    21. As an author, I want to befriend remote authors   🔒 
    22. As an author, I want to feel safe about sharing images and 
@@ -71,7 +71,7 @@
    24. As an author, I want to be able to use my web-browser to manage
      my profile  :ballot_box_with_check:
    25. As an author, I want to be able to use my web-browser to manage/author
-     my posts 🔨  -- Xiaole
+     my posts :ballot_box_with_check:  -- Xiaole
    26. As a server admin, I want to be able add, modify, and remove authors. :ballot_box_with_check:
    27. As a server admin, I want to be able allow users to sign up but
      require my OK to finally be on my server    :hammer: - Greg & Umer
@@ -83,7 +83,7 @@
    32. As an author, my server will know about my friends    :ballot_box_with_check:  have the model
    33. As an author, When I befriend someone it follows them, only when
      the other authors befriends me do I count as a real friend.   :hammer: :ballot_box_with_check:
-   34. As an author, I want to know if I have friend requests.  :hammer: - Xiaole  ui for friends.
+   34. As an author, I want to know if I have friend requests.  :ballot_box_with_check: - Xiaole  ui for friends.
    35. As an author I should be able to browse the public posts of everyone :hammer: -Amber
    36. As an author I should be able to browse the posts of others depending on my status  :hammer:  -Umber & Greg
    37. As a server admin, I want to be able to add nodes to share with  🔒 
@@ -143,7 +143,7 @@
      - implement an alias http://service/posts/postid for Winter 2015 term projects.
    - [ ] FOAF verification involves the 3 hosts of the 3 friends
      A->B->C assuming A B C reside on different hosts.   🔒 
-   - [ :hammer:] Allow users to accept or reject friend requests  -Umber, Xiaole (UI)
+   - [ :hammer: :ballot_box_with_check:] Allow users to accept or reject friend requests  -Umber, Xiaole (UI)
    - [ :hammer:] friend requests can be made by POSTing a friend request to 
      http://service/friendrequest  -Will
    - [ :hammer:] http://service/author/posts (posts that are visible to the currently authenticated user) -Will
