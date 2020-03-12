@@ -42,8 +42,8 @@
 ** User Stories  :fire: Total:42   Need at least 21 for part1
    
    1. As an author I want to make posts. :ballot_box_with_check:   - Xiaole & Umer
-   2. As an author I want to edit posts.  :ballot_box_with_check:  --- Amber
-   3. As an author, posts I create can link to images. :ballot_box_with_check:  --- Amber
+   2. As an author I want to edit posts.  :ballot_box_with_check:  - Amber
+   3. As an author, posts I create can link to images. :ballot_box_with_check:  - Amber
    4. As a server admin, images can be hosted on my server.
    5. As an author, posts I create be private to me     :ballot_box_with_check: - Greg & Umer 
    6. As an author, posts I create be private to another author   :hammer:  - Greg & Umer 
@@ -52,40 +52,40 @@
    9. As an author, posts I create be private to only friends on my host   :ballot_box_with_check:   - Greg & Umer 
    10. As an author, posts I create can be public   :ballot_box_with_check:   - Greg & Umer 
    11. As an author, posts I make can be in simple plain text  :ballot_box_with_check:  - Xiaole
-   12. As an author, posts I make can be in markdown (commonMark is good) :ballot_box_with_check:  --- Amber 
+   12. As an author, posts I make can be in markdown (commonMark is good) :ballot_box_with_check:  - Amber 
    13. As an author, I want a consistent identity per server    :ballot_box_with_check:   - Greg & Umer 
    14. As a server admin, I want to host multiple authors on my server     :ballot_box_with_check:   - Greg & Umer 
    15. As a server admin, I want to share or not share posts with users
      on other servers.   🔒 
    16. As a server admin, I want to share or not share images with users
      on other servers.  🔒 
-   17. As an author, I want to pull in my github activity to my "stream"  🔒 
-   18. As an author, I want to post posts to my "stream"   :hammer: --Umer
-   19. As an author, I want to delete my own posts.  :ballot_box_with_check: -- Xiaole make call from api
-   20. As an author, I want to befriend local authors  :hammer:   -Umer
+   17. As an author, I want to pull in my github activity to my "stream"  🔒 - Amber?
+   18. As an author, I want to post posts to my "stream"   :hammer: - Umer
+   19. As an author, I want to delete my own posts.  :ballot_box_with_check: - Xiaole make call from api
+   20. As an author, I want to befriend local authors  :hammer:   - Umer
    21. As an author, I want to befriend remote authors   🔒 
    22. As an author, I want to feel safe about sharing images and 
      posts with my friends -- images should not publicly accessible
      without authentication.  🔒 
-   23. As an author, I want un-befriend local and remote authors    :hammer:  -Umer
+   23. As an author, I want un-befriend local and remote authors    :hammer:  - Umer
    24. As an author, I want to be able to use my web-browser to manage
      my profile  :ballot_box_with_check:
    25. As an author, I want to be able to use my web-browser to manage/author
-     my posts :ballot_box_with_check:  -- Xiaole
+     my posts :ballot_box_with_check:  - Xiaole
    26. As a server admin, I want to be able add, modify, and remove authors. :ballot_box_with_check:
    27. As a server admin, I want to be able allow users to sign up but
      require my OK to finally be on my server    :ballot_box_with_check: - Greg & Umer
    28. As a server admin, I don't want to do heavy setup to get the
      posts of my author's friends.   🔒  should not hard to add another note
-   29. As a server admin, I want a restful interface for most operations  :hammer: -- Will
-   30. As an author, other authors cannot modify my data :hammer:  -Greg & Umer
+   29. As a server admin, I want a restful interface for most operations  :hammer: - Will
+   30. As an author, other authors cannot modify my data :hammer:  - Greg & Umer
    31. As an author, I want to comment on posts that I can access   :hammer:  :ballot_box_with_check:
    32. As an author, my server will know about my friends    :ballot_box_with_check:  have the model
    33. As an author, When I befriend someone it follows them, only when
      the other authors befriends me do I count as a real friend.   :hammer: :ballot_box_with_check:
    34. As an author, I want to know if I have friend requests.  :ballot_box_with_check: - Xiaole  ui for friends.
-   35. As an author I should be able to browse the public posts of everyone :ballot_box_with_check: -Amber
-   36. As an author I should be able to browse the posts of others depending on my status  :hammer:  -Umer & Greg
+   35. As an author I should be able to browse the public posts of everyone :ballot_box_with_check: - Amber
+   36. As an author I should be able to browse the posts of others depending on my status  :hammer:  - Umer & Greg
    37. As a server admin, I want to be able to add nodes to share with  🔒 
    38. As a server admin, I want to be able to remove nodes and stop
      sharing with them.  🔒 
