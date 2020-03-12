@@ -52,7 +52,7 @@
    9. As an author, posts I create be private to only friends on my host   :ballot_box_with_check:   - Greg & Umer 
    10. As an author, posts I create can be public   :ballot_box_with_check:   - Greg & Umer 
    11. As an author, posts I make can be in simple plain text  :ballot_box_with_check:  - Xiaole
-   12. As an author, posts I make can be in markdown (commonMark is good) :hammer: :ballot_box_with_check:  --- Amber 
+   12. As an author, posts I make can be in markdown (commonMark is good) :ballot_box_with_check:  --- Amber 
    13. As an author, I want a consistent identity per server    :ballot_box_with_check:   - Greg & Umer 
    14. As a server admin, I want to host multiple authors on my server     :ballot_box_with_check:   - Greg & Umer 
    15. As a server admin, I want to share or not share posts with users
