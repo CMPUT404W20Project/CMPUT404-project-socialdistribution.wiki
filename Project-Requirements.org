@@ -148,7 +148,7 @@
      http://service/friendrequest  -Will
    - [ :hammer:] http://service/author/posts (posts that are visible to the currently authenticated user) -Will
    - [ :ballot_box_with_check: ] http://service/author/{AUTHOR_ID}/posts (all posts made by {AUTHOR_ID} visible to the currently authenticated user)   - Will
-   - [ :hammer: ] Images get the same protection that posts get as they are POSTS   -Amber
+   - [ :ballot_box_with_check: ] Images get the same protection that posts get as they are POSTS   -Amber
    - [ 🔒 ] example-article.json is adhered to.
 ** Take-aways
    - [ ] 1 Working Website
