@@ -182,4 +182,45 @@ Agenda:
 </details>
 
 
+<details>
+
+  <summary>
+    Meeting 3 [2020-03-18] - Discussing Tasks Assignments and Task 
+  </summary>
+
+  <hr>
+
+  **Agenda**:
+  
+  1. Current Tasks
+
+      - [ ] Friend querying and foaf - Muhammad
+      - [ ] Posts are missing some fields, need to add to model, require that for complying to specs (ex. source and origin), refer to issue - Muhammad
+      - [ ] HTTP basic auth - username and password for api that is shareable with other groups and is passed along with requests that is validated - Amber/Greg
+      - [ ] Pagination - Will
+      - [ ] Documentation for api endpoints - A bit of everyone
+          - [ ] "author/posts" (Amber),
+          - [ ] "author/<uuid:author_id>" (Greg),
+          - [ ] "friendrequest" (Charlotte)
+          - [ ] "friendquerying" (Muhammad)
+          - [ ] "foaf" (Muhammad)
+          - [ ] old ones (Will)
+      - [ ] Everyone take some issues (~3/4 issues)
+      - [ ] Heroku - Charlotte
+      - [ ] VisibleTo, whitelist - Charlotte
+      - [ ] Github on your stream - Charlotte
+
+
+</hr>
+
+Agenda:
+
+        What did you accomplish since the last meeting?
+        -Implemented viewing posts, commenting on posts.
+        What are you working on until the next meeting?
+        -Implementing registration, authentication, and login.
+</details>
+
+
+
 
