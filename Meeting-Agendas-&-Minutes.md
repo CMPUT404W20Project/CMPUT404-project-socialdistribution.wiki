@@ -185,14 +185,14 @@ Agenda:
 <details>
 
   <summary>
-    Meeting 3 [2020-03-18] - Discussing Tasks Assignments and Task 
+    Meeting 4 [2020-03-18] - Discussing Tasks Assignments and Task 
   </summary>
 
   <hr>
 
   **Agenda**:
   
-  1. Current Tasks
+  - Current Tasks
 
       - [ ] Friend querying and foaf - Muhammad
       - [ ] Posts are missing some fields, need to add to model, require that for complying to specs (ex. source and origin), refer to issue - Muhammad
