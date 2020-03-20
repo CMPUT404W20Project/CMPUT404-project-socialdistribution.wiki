@@ -15,6 +15,9 @@
 [`/api/author/<uuid:author_id>/posts`](#/api/author/<uuid:author_id>/posts) - Author posts endpoint.
 * [Get an author's public posts](#get-author-posts)
 
+[`/api/author/posts`](#/api/author/posts) - Author visible posts endpoint.
+* [Get posts that are visible to the currently authenticated user](#get-posts-for-author)
+
 ***
 <a name="/api/posts"></a>
 ## `/api/posts`
@@ -416,3 +419,15 @@
     ]
 }
 ```
+
+***
+<a name="/api/author/posts"></a>
+## `/api/author/posts`
+***
+
+<a name="get-posts-for-author"></a>
+**Description:** Get posts that are visible to the currently authenticated user.
+
+**Method:** `GET`
+
+**Body:** None
