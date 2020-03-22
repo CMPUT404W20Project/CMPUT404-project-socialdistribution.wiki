@@ -201,7 +201,7 @@ Agenda:
       - [ ] Documentation for api endpoints - A bit of everyone
           - [ ] "author/posts" (Amber),
           - [ ] "author/<uuid:author_id>" (Greg),
-          - [ ] "friendrequest" (Charlotte)
+          - [x] "friendrequest" (Charlotte)
           - [ ] "friendquerying" (Muhammad)
           - [ ] "foaf" (Muhammad)
           - [ ] old ones (Will)
