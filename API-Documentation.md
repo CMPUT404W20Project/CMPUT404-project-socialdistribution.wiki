@@ -13,10 +13,10 @@
 * [Get the comments on a post](#get-post-comments)
 
 [`/api/author/<uuid:author_id>/posts`](#/api/author/<uuid:author_id>/posts) - Author posts endpoint.
-* [Get an author's public posts](#get-author-posts)
+* [Get an author's public posts](#get_specific_author_posts)
 
 [`/api/author/posts`](#/api/author/posts) - Author visible posts endpoint.
-* [Get posts that are visible to the currently authenticated user](#get-posts-for-author)
+* [Get all the posts that are visible to the currently authenticated user](#get_author_posts)
 
 ***
 <a name="/api/posts"></a>
@@ -355,7 +355,7 @@
 ## `/api/author/<uuid:author_id>/posts`
 ***
 
-<a name="get-author-posts"></a>
+<a name="get_specific_author_posts"></a>
 **Description:** Get publicly visible posts from one author on our node.
 
 **Method:** `GET`
@@ -425,7 +425,7 @@
 ## `/api/author/posts`
 ***
 
-<a name="get-posts-for-author"></a>
+<a name="get_author_posts"></a>
 **Description:** Get posts that are visible to the currently authenticated user.
 
 **Method:** `GET`
