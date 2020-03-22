@@ -18,6 +18,9 @@
 [`/api/author/posts`](#/api/author/posts) - Author visible posts endpoint.
 * [Get all the posts that are visible to the currently authenticated user](#get_author_posts)
 
+[`/api/friendrequest`](#/api/friendrequest) - Friend requests endpoint.
+* [Make a friend request](#post-friendrequest)
+
 ***
 <a name="/api/posts"></a>
 ## `/api/posts`
@@ -508,3 +511,40 @@
     ]
 }
 ```
+
+***
+<a name="/api/friendrequest"></a>
+## `/api/friendrequest`
+***
+
+<a name="post-friendrequest"></a>
+**Description:** Make a friend request.
+
+**Method:** `POST`
+
+**Body:** JSON of the new friend request.
+
+**Example Body:**
+
+```
+{
+	"query":"friendrequest",
+	"author": {
+		"id":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+		"host":"http://127.0.0.1:5454/",
+		"displayName":"Greg Johnson"
+                "url":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+	},
+	"friend": {
+		"id":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e637281",
+		"host":"http://127.0.0.1:5454/",
+		"displayName":"Lara Croft",
+                "url":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+
+	}
+}
+```
+
+**Response:** None.
+
+
