@@ -431,3 +431,80 @@
 **Method:** `GET`
 
 **Body:** None
+
+**Response:** JSON containing all the posts that are visible to the currently authenticated user. 405 if method isn't GET.
+
+**Example Response:**
+
+```
+
+{
+    "query": "posts",
+    "count": 2,
+    "size": "IMPLEMENT PAGINATION",
+    "next": "IMPLEMENT PAGINATION",
+    "previous": "IMPLEMENT PAGINATION",
+    "posts": [
+        {
+            "title": "my",
+            "source": "POST HAS NO ATTRIBUTE SOURCE",
+            "origin": "POST HAS NO ATTRIBUTE ORIGIN",
+            "description": "",
+            "contentType": "text/plain",
+            "content": "",
+            "author": {
+                "id": "139fee93-a1fd-44be-bfa5-eff3added7fd",
+                "url": "/author/139fee93-a1fd-44be-bfa5-eff3added7fd",
+                "host": "",
+                "displayName": "",
+                "firstName": "Test",
+                "lastName": "Amber",
+                "email": "amber@test.com"
+            },
+            "categories": [
+                "web",
+                "tutorial"
+            ],
+            "count": 0,
+            "size": "IMPLEMENT PAGINATION",
+            "next": "IMPLEMENT PAGINATION",
+            "comments": [],
+            "published": "2020-01-01T00:00:00+00:00",
+            "id": "54074a8a-6933-4297-82c0-d464a3c8b43d",
+            "visibility": "PUBLIC",
+            "visibleTo": "",
+            "unlisted": false
+        },
+        {
+            "title": "hi",
+            "source": "POST HAS NO ATTRIBUTE SOURCE",
+            "origin": "POST HAS NO ATTRIBUTE ORIGIN",
+            "description": "",
+            "contentType": "image/png;base64",
+            "content": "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",
+            "author": {
+                "id": "67552447-907c-469f-b9ba-5360d2e68496",
+                "url": "/author/67552447-907c-469f-b9ba-5360d2e68496",
+                "host": "",
+                "displayName": "",
+                "firstName": "Amber",
+                "lastName": "Huang",
+                "email": "heyue@ualberta.ca"
+            },
+            "categories": [
+                "web",
+                "tutorial"
+            ],
+            "count": 0,
+            "size": "IMPLEMENT PAGINATION",
+            "next": "IMPLEMENT PAGINATION",
+            "comments": [],
+            "published": "2020-01-01T00:00:00+00:00",
+            "id": "ba80cb27-f58c-4527-a7bd-b122001ac763",
+            "visibility": "PUBLIC",
+            "visibleTo": "",
+            "unlisted": false
+        }
+    ]
+}
+```
