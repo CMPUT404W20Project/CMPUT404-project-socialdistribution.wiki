@@ -548,3 +548,32 @@
 **Response:** None.
 
 
+
+***
+<a name="/api/author/<uuid:authorid>"></a>
+## `/api/author`
+***
+
+<a name="api_get_author_profile"></a>
+**Description:** Get the user profile.
+
+**Method:** `GET`
+
+**Body:** None.
+
+**Example Response:**
+
+```
+{
+        "id": "18f396a9-b40f-4a57-b93f-3e970df35ef8", 
+        "url": "/author/18f396a9-b40f-4a57-b93f-3e970df35ef8", 
+        "host": "", 
+        "displayName": "", 
+        "firstName": "test", 
+        "lastName": "user", 
+        "email": "test@user.com", 
+        "friends": []
+}
+```
+
+**Response:** Json containing public author profile.
