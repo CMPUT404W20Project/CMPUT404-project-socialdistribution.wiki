@@ -593,7 +593,7 @@ POST http://127.0.0.1:8000/api/author/c100baab-1620-4ed6-aade-4ba31b158ac6/frien
 
 ***
 <a name="/api/author/<uuid:author_uuid>/friends/<path:author_friend_url>"></a>
-#### `/api/author/<uuid:author_uuid>/friends/<path:author_friend_url>`
+### `/api/author/<uuid:author_uuid>/friends/<path:author_friend_url>`
 ***
 
 <a name="get-author-friends-with-author"></a>
