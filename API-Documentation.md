@@ -20,7 +20,7 @@
 
 [`/api/author/<uuid:author_uuid>/friends`](#/api/author/<uuid:author_uuid>/friends) - Author's friends endpoint.
 * [Get a list of all author's friends](#get-author-friends)
-* [Check if anyone in the list is author's friend](#post-author-friends)
+* [Check if anyone in a list is an author's friend](#post-author-friends)
 
 [`/api/author/<uuid:author_uuid>/friends/<path:author_friend_url>`](#/api/author/<uuid:author_uuid>/friends/<path:author_friend_url>) - Author's friend verification endpoint.
 * [Get author's friend status with another author](#get-author-friends-with-author)
@@ -517,6 +517,106 @@
             "unlisted": false
         }
     ]
+}
+```
+
+***
+<a name="/api/author/<uuid:author_uuid>/friends"></a>
+## `api/author/<uuid:author_uuid>/friends`
+***
+
+<a name="get-author-friends"></a>
+**Description:** Get a list of all author's friends.
+
+**Method:** `GET`
+```
+GET http://127.0.0.1:8000/api/author/c100baab-1620-4ed6-aade-4ba31b158ac6/friends
+```
+
+**Body:** None
+
+**Response:** JSON containing a list of author's friends.
+
+
+**Example Response:**
+
+```
+{
+    "query": "friends",
+    "authors": [
+        "http://127.0.0.1//author/4b57b8f7-45c8-4ce3-a784-77be8e28be1a",
+        "http://127.0.0.1//author/d9ad413e-54a3-4892-934f-4dff2220aa9f"
+    ]
+}
+```
+
+<a name="post-author-friends"></a>
+**Description:** Check if anyone in a list is an author's friends.
+
+**Method:** `POST`
+```
+POST http://127.0.0.1:8000/api/author/c100baab-1620-4ed6-aade-4ba31b158ac6/friends
+```
+
+**Example Body:**
+```
+{
+    "query":"friends",
+    "author": "http://127.0.0.1:8000/author/c100baab-1620-4ed6-aade-4ba31b158ac6",
+    "authors": [
+        "http://127.0.0.1//author/d9ad413e-54a3-4892-934f-4dff2220aa9f",
+        "http://127.0.0.1//author/5c320c1f-40c7-4f8d-bc3e-f79575b3c2e1",
+        "http://127.0.0.1//author/bbc2bc2d-c555-4023-be1f-acd863a4cd2a",
+        "http://127.0.0.1//author/0f7bea5f-5619-4987-bea0-0e753b6e5c09",
+        "http://127.0.0.1//author/4b57b8f7-45c8-4ce3-a784-77be8e28be1a"
+    ]
+
+}
+```
+
+**Response:** JSON containing a list of author's friends from the original list sent.
+
+**Example Response:**
+
+```
+{
+    "query": "friends",
+    "author": "http://127.0.0.1:8000/author/c100baab-1620-4ed6-aade-4ba31b158ac6",
+    "authors": [
+        "http://127.0.0.1//author/d9ad413e-54a3-4892-934f-4dff2220aa9f",
+        "http://127.0.0.1//author/4b57b8f7-45c8-4ce3-a784-77be8e28be1a"
+    ]
+}
+```
+
+***
+<a name="/api/author/<uuid:author_uuid>/friends/<path:author_friend_url>"></a>
+## `/api/author/<uuid:author_uuid>/friends/<path:author_friend_url>`
+***
+
+<a name="get-author-friends-with-author"></a>
+**Description:** Get author's friend status with another author; true or false.
+
+**Method:** `GET`
+```
+GET http://127.0.0.1:8000/api/author/c100baab-1620-4ed6-aade-4ba31b158ac6/friends/127.0.0.1%2F%2Fauthor%2F0f7bea5f-5619-4987-bea0-0e753b6e5c09
+```
+
+**Body:** None
+
+**Response:** JSON containing a list of author's friends and whether author is friends with the given author (true or false)
+
+
+**Example Response:**
+
+```
+{
+    "query": "friends",
+    "authors": [
+        "http://127.0.0.1//author/4b57b8f7-45c8-4ce3-a784-77be8e28be1a",
+        "http://127.0.0.1//author/d9ad413e-54a3-4892-934f-4dff2220aa9f"
+    ],
+    "friends": false
 }
 ```
 
