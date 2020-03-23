@@ -550,6 +550,8 @@ GET http://127.0.0.1:8000/api/author/c100baab-1620-4ed6-aade-4ba31b158ac6/friend
 }
 ```
 
+***
+
 <a name="post-author-friends"></a>
 **Description:** Check if anyone in a list is an author's friends.
 
