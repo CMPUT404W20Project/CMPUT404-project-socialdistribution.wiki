@@ -18,6 +18,14 @@
 [`/api/author/posts`](#/api/author/posts) - Author visible posts endpoint.
 * [Get all the posts that are visible to the currently authenticated user](#get_author_posts)
 
+[`/api/author/<uuid:author_uuid>/friends`](#/api/author/<uuid:author_uuid>/friends) - Author's friends endpoint.
+* [Get a list of all author's friends](#get-author-friends)
+* [Check if anyone in the list is author's friend](#post-author-friends)
+
+[`/api/author/<uuid:author_uuid>/friends/<path:author_friend_url>`](#/api/author/<uuid:author_uuid>/friends/<path:author_friend_url>) - Author's friend verification endpoint.
+* [Get author's friend status with another author](#get-author-friends-with-author)
+
+
 [`/api/friendrequest`](#/api/friendrequest) - Friend requests endpoint.
 * [Make a friend request](#post-friendrequest)
 
