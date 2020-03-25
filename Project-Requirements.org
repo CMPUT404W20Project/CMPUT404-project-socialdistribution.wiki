@@ -59,7 +59,7 @@
      on other servers.   🔒 
    16. As a server admin, I want to share or not share images with users
      on other servers.  🔒 
-   17. As an author, I want to pull in my github activity to my "stream"  🔒 - 
+   17. As an author, I want to pull in my github activity to my "stream"   :ballot_box_with_check:  - Xiaole
    18. As an author, I want to post posts to my "stream"   :hammer: - Umer
    19. As an author, I want to delete my own posts.  :ballot_box_with_check: - Xiaole make call from api
    20. As an author, I want to befriend local authors  :hammer:   - Umer
