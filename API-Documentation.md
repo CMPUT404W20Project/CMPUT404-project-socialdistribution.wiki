@@ -25,9 +25,12 @@
 [`/api/author/<uuid:author_uuid>/friends/<path:author_friend_url>`](#/api/author/<uuid:author_uuid>/friends/<path:author_friend_url>) - Author's friend verification endpoint.
 * [Get author's friend status with another author](#get-author-friends-with-author)
 
-
 [`/api/friendrequest`](#/api/friendrequest) - Friend requests endpoint.
 * [Make a friend request](#post-friendrequest)
+
+[`/api/author/<uuid:authorid>`](#/api/author/<uuid:authorid>) - Author profile endpoint.
+* [Get the user profile](#get_author_profile)
+
 
 ***
 <a name="/api/posts"></a>
@@ -661,10 +664,10 @@ GET http://127.0.0.1:8000/api/author/c100baab-1620-4ed6-aade-4ba31b158ac6/friend
 
 ***
 <a name="/api/author/<uuid:authorid>"></a>
-## `/api/author`
+## `/api/author/<uuid:authorid>`
 ***
 
-<a name="api_get_author_profile"></a>
+<a name="get_author_profile"></a>
 **Description:** Get the user profile.
 
 **Method:** `GET`
