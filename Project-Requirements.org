@@ -66,7 +66,7 @@
    21. As an author, I want to befriend remote authors   🔒 
    22. As an author, I want to feel safe about sharing images and 
      posts with my friends -- images should not publicly accessible
-     without authentication.  🔒 
+     without authentication.  :ballot_box_with_check: 
    23. As an author, I want un-befriend local and remote authors    :hammer:  - Umer
    24. As an author, I want to be able to use my web-browser to manage
      my profile  :ballot_box_with_check:
