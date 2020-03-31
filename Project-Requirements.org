@@ -76,9 +76,9 @@
    27. As a server admin, I want to be able allow users to sign up but
      require my OK to finally be on my server    :ballot_box_with_check: - Greg & Umer
    28. As a server admin, I don't want to do heavy setup to get the
-     posts of my author's friends.   🔒  should not hard to add another note
-   29. As a server admin, I want a restful interface for most operations  :hammer: - Will
-   30. As an author, other authors cannot modify my data :hammer:  - Greg & Umer
+     posts of my author's friends.   :ballot_box_with_check:  should not hard to add another note
+   29. As a server admin, I want a restful interface for most operations  :ballot_box_with_check:
+   30. As an author, other authors cannot modify my data :ballot_box_with_check:  - Greg & Umer
    31. As an author, I want to comment on posts that I can access   :hammer:  :ballot_box_with_check:
    32. As an author, my server will know about my friends    :ballot_box_with_check:  have the model
    33. As an author, When I befriend someone it follows them, only when
@@ -94,7 +94,7 @@
    40. As a server admin, node to node connections can be authenticated
      with HTTP Basic Auth   🔒 
    41. As a server admin, I can disable the node to node interfaces for
-     connections that are not authenticated!  🔒 
+     connections that are not authenticated!  :ballot_box_with_check: 
    42. As an author, I want to be able to make posts that are unlisted,
      that are publicly shareable by URI alone (or for embedding images) :ballot_box_with_check: - Amber
 ** Main Concepts
