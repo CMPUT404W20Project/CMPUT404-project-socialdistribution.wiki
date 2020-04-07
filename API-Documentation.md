@@ -31,6 +31,8 @@
 [`/api/author/<uuid:authorid>`](#/api/author/<uuid:authorid>) - Author profile endpoint.
 * [Get the user profile](#get_author_profile)
 
+[`/api/author/github`](#/api/author/github) - Author's GitHub posts endpoint.
+* [Get the author's github activites](#get_author_github_posts)
 
 ***
 <a name="/api/posts"></a>
@@ -690,3 +692,17 @@ GET http://127.0.0.1:8000/api/author/c100baab-1620-4ed6-aade-4ba31b158ac6/friend
 ```
 
 **Response:** Json containing public author profile.
+
+***
+<a name="/api/author/github"></a>
+## `/api/author/github`
+***
+
+<a name="get_author_github_posts"></a>
+**Description:** Get the author's GitHub activities.
+
+**Method:** `GET`
+
+**Body:** None.
+
+**Response:** None.
